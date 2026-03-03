@@ -1,0 +1,19 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.login {
+    margin-top: 5rem;
+    .uptask {
+        @include m.textoDegradado(v.$cyan);
+    }
+
+    input[type="submit"] {
+        @include m.boton(v.$cyan, v.$blanco)//mixin de boton que toma el color de fonto y el color de texto.
+    }
+
+    .acciones {
+        a {
+            color: v.$cyan;
+        }
+    }
+}

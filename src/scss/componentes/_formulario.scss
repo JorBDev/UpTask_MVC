@@ -1,0 +1,20 @@
+@use 'base/mixins' as m;
+@use 'base/variables' as v;
+
+.formulario {
+    margin-top: 5rem;
+    .campo {
+        display: flex;
+        align-items: center;
+        margin-bottom: 2rem;
+        label {
+            flex: 0 0 10rem; // factor de crecimiento y decrecimiento de 0 para que su medida fija sea 10rem
+        }
+        input {
+            flex: 1;
+            padding: 1rem;
+            border: none;
+            background-color: lighten(v.$gris, 40%);
+        }
+    }
+}
